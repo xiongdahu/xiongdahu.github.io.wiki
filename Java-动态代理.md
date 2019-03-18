@@ -1,3 +1,11 @@
+---
+title: 'Java-动态代理'
+date: 2016-10-10
+tags: 
+  - java
+  - code
+--- 
+
 ### 好文
 [Java 动态代理机制分析及扩展](http://www.ibm.com/developerworks/cn/java/j-lo-proxy1/)
 

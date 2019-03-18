@@ -1,3 +1,11 @@
+---
+title: 'Java-HashMap笔记'
+date: 2016-10-10
+tags: 
+  - java
+  - code
+--- 
+
 #### 看到几篇不错的博客，关于hashmap的原理：
 
 [Java 8：HashMap的性能提升](http://www.importnew.com/14417.html)

@@ -1,3 +1,11 @@
+---
+title: 'Java-concurrency-2-Runnable-Callable-Future-Executor'
+date: 2016-10-10
+tags: 
+  - java
+  - code
+--- 
+
 ### 定义任务的内容  
 
 多线程编程的核心元素就是任务，任务是独立的活动。不依赖其他任务的状态，结果，以及边界效应。  

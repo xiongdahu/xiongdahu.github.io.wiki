@@ -1,3 +1,11 @@
+---
+title: 'jedis-access-redis-server-in-virtualbox'
+date: 2016-10-10
+tags: 
+  - java
+  - code
+--- 
+
 ####笔记本没法使用linux，垃圾显卡问题一直解决不了，在虚拟机中安装了redis，在windows中使用jedis获取redis server。
 1. Find `redis.conf` file and comment out the line that reads `bind127.0.0.1`,change to `bind 0.0.0.0`;
 2. restart the redis server:  `$./bin/redis-server  ./redis.conf `

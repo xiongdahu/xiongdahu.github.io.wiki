@@ -1,3 +1,11 @@
+---
+title: 'Java-concurrency-3-synchronized-or-Lock'
+date: 2016-10-10
+tags: 
+  - java
+  - code
+--- 
+
 ### synchronized method和synchronized block的区别
 如果是synchronized(this),那么和synchronized 方法没有任何区别，锁定对象都是方法所在的对象。
 ```

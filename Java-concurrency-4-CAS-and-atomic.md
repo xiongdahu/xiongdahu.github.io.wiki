@@ -1,3 +1,11 @@
+---
+title: 'Java-concurrency-4-CAS-and-atomic'
+date: 2016-10-10
+tags: 
+  - java
+  - code
+--- 
+
 #### AtomicLong code:
 ```
 public final long incrementAndGet() {

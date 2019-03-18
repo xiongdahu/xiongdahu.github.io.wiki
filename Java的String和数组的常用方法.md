@@ -1,3 +1,11 @@
+---
+title: 'Java的String和数组的常用方法'
+date: 2016-10-10
+tags: 
+  - java
+  - code
+--- 
+
 下面是常用的String和数组的一些方法，有些技巧在面试笔试题很有用。做个笔记，因为是从onenote拷贝过来的，就不调整格式了。直接看吧
 ```	
         1. 字符创驻留（String Interning）：

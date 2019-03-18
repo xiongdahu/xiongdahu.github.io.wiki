@@ -1,3 +1,11 @@
+---
+title: 'Java泛型'
+date: 2016-10-10
+tags: 
+  - java
+  - code
+--- 
+
 ### 泛型
 ```java
 // 类
@@ -102,6 +110,6 @@ class Manager extends Employee
 ```
 ### 通配符 和 PECS
 Pair<? extends Employee〉
-Pair<? super Manager
+Pair<? super Manager>
 
 ### 反射和泛型

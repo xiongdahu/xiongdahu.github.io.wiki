@@ -1,3 +1,11 @@
+---
+title: 'IO-Java678的文件读写方法'
+date: 2016-10-10
+tags: 
+  - java
+  - code
+--- 
+
 资料：[Reading and writing text files](http://www.javapractices.com/topic/TopicAction.do?Id=42)
 
 不要用File对象，改用Path对象，该对象既表示文件路径，也表示文件文本（应该认为文件也是路径的一部分），对于以前的File,可以File.toPath()得到一个Path对象。

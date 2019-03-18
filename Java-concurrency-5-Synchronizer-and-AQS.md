@@ -1,3 +1,11 @@
+---
+title: 'Java-concurrency-5-Synchronizer-and-AQS'
+date: 2016-10-10
+tags: 
+  - java
+  - code
+--- 
+
 #### 好难，看不懂呀！
 
 #### 先自己写一个CountDownLatch的示例：

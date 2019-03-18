@@ -1,3 +1,11 @@
+---
+title: 'IO-Java的各种Stream和Writer-Reader'
+date: 2016-10-10
+tags: 
+  - java
+  - code
+--- 
+
 ###一
 上次总结了java 678 中不同读写文件的方法，这次总结一下基本的IO流。网上的总结大部分是以Stream和Reader、Writer来介绍的。这次从封装层次来介绍。
 

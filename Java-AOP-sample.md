@@ -1,3 +1,11 @@
+---
+title: 'Java-AOP-sample'
+date: 2016-10-10
+tags: 
+  - java
+  - code
+--- 
+
 找到一个最简单的介绍，不怎么想翻译，直接看原文吧:
 
 [A Simple Introduction to AOP](https://www.javacodegeeks.com/2012/06/simple-introduction-to-aop.html)

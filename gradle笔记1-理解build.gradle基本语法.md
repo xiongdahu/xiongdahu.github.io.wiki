@@ -1,3 +1,11 @@
+---
+title: 'gradle笔记1-理解build.gradle基本语法'
+date: 2016-10-10
+tags: 
+  - java
+  - code
+--- 
+
 本文是gradle学习教程的第一篇，后面还有一点tips另起一篇。首发[简书](http://www.jianshu.com/p/469d7c5fec88)
 
 

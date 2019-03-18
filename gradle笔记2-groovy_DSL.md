@@ -1,3 +1,11 @@
+---
+title: 'gradle笔记1-理解build.gradle基本语法'
+date: 2016-10-10
+tags: 
+  - java
+  - code
+--- 
+
 前面说了会有一篇gradle tips的笔记，不过发现已经有人做了非常详细了。链接在最后。
 ####DSL语法
 gradle使用的基于groovy中的DSL语法，所谓的dsl，就是基于groovy发明的新的“编程语言”，gradle dsl是groovy的超集，就是你可以完全使用groovy的语法，但是你还是会看到很多不是groovy语法，这时不要困惑，这些语法不过是gradle利用groovy提供的元编程能力提供的新语法。

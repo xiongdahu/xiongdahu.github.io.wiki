@@ -1,3 +1,11 @@
+---
+title: 'Java的==和equal区别'
+date: 2016-10-10
+tags: 
+  - java
+  - code
+--- 
+
 ```
 /**
  * samples for == and equal() 

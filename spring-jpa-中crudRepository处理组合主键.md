@@ -1,3 +1,11 @@
+---
+title: 'spring-jpa-中crudRepository处理组合主键'
+date: 2016-10-10
+tags: 
+  - java
+  - code
+--- 
+
 ## 组合主键
 如果一个entity的主键是有两列组合成的，那么在jpa中需要将这两列封装成一个类：
 ```
